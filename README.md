@@ -1,3 +1,5 @@
+> **Dieser Fork:** experimentelle Python-Portierung im Ordner [python/](python/).
+
 # ism7mqtt
 
 Get all statistics and values from your Wolf ISM7 and send them to an mqtt server without using the smartset cloud or scraping the smartset UI. It connects directly to your ism7.
